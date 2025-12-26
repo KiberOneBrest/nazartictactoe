@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(3, 100px);
+    gap: 10px;
+}
+.fragment {
+    width: 100px;
+    height: 100px;
+    border: 1px solid white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 48px;
+    color: white;
+}
+button {
+    padding: 5px;
+    border-radius: 5px;
+    margin-top: 20px;
+    border: none;
+    width: 323px;
+}
+.tictactoe {
+    display: flex;
+    justify-content: center;
+    width: 400px;
+    height: 520px;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: rgb(50, 50, 50);
+    color: white;
+}
+
+.tictactoeDiv {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(50, 50, 50);
+    height: 100vh;
+}
+.tictactoeBox {
+    margin-top: 30px;
+}
+h1{
+    margin-bottom: 20px;
+    color: white;
+}
+.result {
+    color: white;
+    margin-top: 10px;
+}
+.start{
+    height: 30px;
+}
